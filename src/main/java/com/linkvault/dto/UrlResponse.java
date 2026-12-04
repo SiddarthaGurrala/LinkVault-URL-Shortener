@@ -1,13 +1,24 @@
+
 package com.linkvault.dto;
 
 import java.time.LocalDateTime;
-
 import com.linkvault.enums.UrlStatus;
 
 public class UrlResponse {
-    
 
-        public UrlResponse(
+    private Long id;
+    private String originalUrl;
+    private String shortCode;
+    private String shortUrl;
+    private Boolean active;
+    private UrlStatus status;
+    private Long clickCount;
+    private LocalDateTime createdAt;
+    private LocalDateTime updatedAt;
+    private LocalDateTime expiresAt;
+    private LocalDateTime lastAccessedAt;
+
+    public UrlResponse(
             Long id,
             String originalUrl,
             String shortCode,
